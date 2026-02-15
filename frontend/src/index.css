@@ -1,0 +1,25 @@
+:root {
+  --bg-panel: rgba(15, 23, 42, 0.92);
+  --border: rgba(148, 163, 184, 0.2);
+  --text: #e2e8f0;
+  --green: #22c55e;
+  --orange: #f97316;
+  --red: #ef4444;
+}
+
+body {
+  background: #0f172a;
+  color: var(--text);
+}
+
+.panel {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+  backdrop-filter: blur(8px);
+}
+
+.risk-normal { color: var(--green); }
+.risk-yuksek { color: var(--orange); }
+.risk-kritik { color: var(--red); }
